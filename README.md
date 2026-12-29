@@ -1,4 +1,5 @@
-<img width="512" alt="K-bug writing code" src="https://github.com/user-attachments/assets/d601f0df-0d41-43e6-87d6-d038625d7a24" />
+<img width="1512" height="2688" alt="K-bug writing code" src="https://github.com/user-attachments/assets/fd8a564c-1d59-472a-a2bf-8e2a59ecd67f" />
+
 
 
 # K-Bug
