@@ -1,6 +1,4 @@
-
-<img width="589"  alt="K-Bug Banner" src="https://github.com/user-attachments/assets/77ab16ff-c399-45eb-bd6e-fbdb76ec4147" />
-
+![K-Bug Banner](./assets/077.png)
 
 # K-Bug
 
