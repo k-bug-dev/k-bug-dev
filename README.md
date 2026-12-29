@@ -1,16 +1,48 @@
-## Hi there 👋
+![K-Bug Banner](./assets/banner.png)
 
-<!--
-**k-bug-dev/k-bug-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# K-Bug
 
-Here are some ideas to get you started:
+### Junior Full-Stack Developer | React & Django
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a developer focused on building modern web applications with clean interfaces, practical functionality, and maintainable architecture.
+
+Currently working with **React** and **Django REST Framework**, while continuously exploring better ways to build and ship software.
+
+---
+
+### Featured Project
+
+**BeeHive — Analytics Dashboard**
+
+A full-stack analytics platform built to connect data sources, visualize business metrics, and provide customizable dashboards.
+
+- React-based frontend
+- Django REST Framework backend
+- Multiple data source integrations
+- Interactive charts and customizable KPIs
+- Authentication and user settings
+- Docker-based development environment
+
+[Explore BeeHive →](https://github.com/amirkbug/BeeHive)
+
+---
+
+### Tech Stack
+
+**Frontend**
+
+React · Next.js · JavaScript · Redux Toolkit · TanStack Query · Tailwind CSS
+
+**Backend**
+
+Python · Django · Django REST Framework · PostgreSQL · Redis
+
+**Tools**
+
+Git · GitHub · Docker · Figma
+
+---
+
+### Connect
+
+[YouTube](https://youtube.com/@NONETOASTstudio) · [Instagram](https://instagram.com/nonetoaststudio) · [ArtStation](https://artstation.com/nonetoast) · [X](https://x.com/nonetoaststudio)
