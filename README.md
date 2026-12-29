@@ -1,4 +1,5 @@
-![K-Bug Banner](./assets/077.png)
+<img width="512" alt="K-bug writing code" src="https://github.com/user-attachments/assets/d601f0df-0d41-43e6-87d6-d038625d7a24" />
+
 
 # K-Bug
 
