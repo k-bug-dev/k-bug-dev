@@ -1,5 +1,5 @@
 
-<img width="989" height="873" alt="K-Bug Banner" src="https://github.com/user-attachments/assets/77ab16ff-c399-45eb-bd6e-fbdb76ec4147" />
+<img width="589"  alt="K-Bug Banner" src="https://github.com/user-attachments/assets/77ab16ff-c399-45eb-bd6e-fbdb76ec4147" />
 
 
 # K-Bug
