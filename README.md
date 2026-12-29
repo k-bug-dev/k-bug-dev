@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="500" alt="k-bug-writing-code" src="https://github.com/user-attachments/assets/300c4617-d6e9-4d50-b44c-fe801830bf7d" />
+<img width="200" alt="k-bug-writing-code" src="https://github.com/user-attachments/assets/300c4617-d6e9-4d50-b44c-fe801830bf7d" />
 
 # K-Bug
 
