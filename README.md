@@ -235,6 +235,6 @@ A collaborative academic project built with Django and Django REST Framework.
 [![Instagram](https://img.shields.io/badge/Instagram-NONETOAST-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/nonetoaststudio)
 [![ArtStation](https://img.shields.io/badge/ArtStation-NONETOAST-13AFF0?style=for-the-badge&logo=artstation&logoColor=white)](https://artstation.com/nonetoast)
 [![X](https://img.shields.io/badge/X-NONETOAST-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/nonetoaststudio)
-[![Telegram](https://img.shields.io/badge/X-NONETOAST-000000?style=for-the-badge&logo=x&logoColor=white)](https://t.me/+SuQZkYkKms8EwYzdk)
+[![Telegram](https://img.shields.io/badge/Telegram-NONETOAST-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/+SuQZkYkKms8EwYzdk)
 
 </div>
