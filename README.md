@@ -206,11 +206,11 @@ A collaborative academic project built with Django and Django REST Framework.
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=k-bug-dev&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" alt="K-Bug GitHub Statistics" />
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=k-bug-dev&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" alt="K-Bug GitHub Statistics" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=k-bug-dev&layout=compact&theme=transparent&hide_border=true&langs_count=8" alt="Most Used Languages" />
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=k-bug-dev&layout=compact&theme=transparent&hide_border=true&langs_count=8" alt="Most Used Languages" />
 
-<img height="165" src="https://streak-stats.demolab.com?user=k-bug-dev&theme=transparent&hide_border=true" alt="GitHub Contribution Streak" />
+<img height="165" src="https://streak-stats.demolab.com?user=k-bug-dev&theme=transparent&hide_border=true" alt="GitHub Streak" />
 
 </div>
 
