@@ -89,7 +89,7 @@ Currently, my main focus is improving my frontend engineering skills and buildin
 
 **Full-Stack Analytics Platform**
 
-[Repository](https://github.com/k-bug-dev/BeeHive)
+[Repository](https://github.com/k-bug-dev/BeeHive) · [Figma Design](https://www.figma.com/design/oRAyS9xYUj2vcHeIuWponG/BeeHive?node-id=3597-37984&t=SKhE0cpFveCXRJMK-1)
 
 A full-stack analytics dashboard designed to connect business data sources, visualize important metrics, and provide a customizable workspace for business analytics.
 
